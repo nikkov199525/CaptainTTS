@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="eng">hello</string>
+    <string name="rus">привет</string>
+    <string name="ukr">привет</string>
+    <string name="app_name">Captain TTS</string>
+    <string name="tts_settings_label">Captain TTS Settings</string>
+    <string name="setting_default_nummode">Processing of numbers</string>
+    <string name="setting_default_punctuation">Punctuation level</string>
+    <string name="setting_default_pseudo">Enable pseudo english</string>
+    <string name="setting_english_espeak_ng">English text through eSpeak NG</string>
+    <string name="setting_espeak_language">eSpeak NG language</string>
+    <string name="setting_espeak_voice">eSpeak NG voice</string>
+    <string name="setting_default_rate">Speech rate multiplier</string>
+    <string name="set_default_message">Captain is not set as your default text-to-speech engine. Would you like to set it now?</string>
+    <string name="no_settings">No settings available</string>
+    <string name="current_tts_locale">Default voice: %s</string>
+    <string name="available_voices">Voices installed: %d</string>
+    <string name="sample_text">This is a sample of text spoken in %s</string>
+<string name="voice_data_failed_message">Не удалось загрузить голосовые данные. Проверьте SD-карту.</string>
+    <string name="error_message">Не удалось запустить синтезатор Капитан.</string>
+    <string name="loading_failed_title">Ошибка при загрузке Капитана</string>
+    <string name="loading_failed_message">При загрузке Капитанапроизошла ошибка. Сообщить об этом разработчику?</string>
+    <string name="tts_settings">Общие настройки</string>
+    <string name="engine_settings">Настройки Капитана</string>
+    <string name="loading">Загрузка...</string>
+    <string name="loading_failed">Не удалось загрузить Капитана.</string>
+    <string name="import_dictionaries">Import dictionaries and configuration</string>
+    <string name="import_dictionaries_summary">Select the TXT files from captaintts-data. To apply later edits, import the files again.</string>
+    <string name="clear_dictionaries">Clear imported files</string>
+    <string name="clear_dictionaries_confirmation">Remove the imported copies of dictionaries and configuration?</string>
+    <string name="dictionaries_imported">Imported all selected files.</string>
+    <string name="dictionary_import_failed">Some selected files could not be imported. Select supported TXT files from captaintts-data.</string>
+    <string name="dictionary_clear_failed">Could not clear all imported files.</string>
+</resources>

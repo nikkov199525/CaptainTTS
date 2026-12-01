@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="loading" />
+    <item type="id" name="success" />
+    <item type="id" name="engineSettings" />
+    <item type="id" name="ttsSettings" />
+    <item type="id" name="failure" />
+</resources>

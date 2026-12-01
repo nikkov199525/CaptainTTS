@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="default_nummode_entries">
+        <item>повнистю</item>
+        <item>по одній</item>
+        <item>парами</item>
+        <item>по три</item>
+    </string-array>
+    <string-array name="default_punctuation_entries">
+        <item>ні</item>
+        <item>деякі</item>
+        <item>більшість</item>
+        <item>все</item>
+    </string-array>
+    <string-array name="espeak_language_entries">
+        <item>Англійська (Велика Британія)</item>
+        <item>Англійська (США)</item>
+    </string-array>
+    <string-array name="espeak_voice_entries">
+        <item>Звичайний</item>
+        <item>Чоловічий 1</item>
+        <item>Чоловічий 2</item>
+        <item>Жіночий 1</item>
+        <item>Жіночий 2</item>
+    </string-array>
+</resources>

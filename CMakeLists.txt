@@ -1,0 +1,61 @@
+cmake_minimum_required(VERSION 3.22)
+project(CaptainTTS VERSION 0.7 LANGUAGES C CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+if(POLICY CMP0135)
+    cmake_policy(SET CMP0135 NEW)
+endif()
+
+include(FetchContent)
+FetchContent_Declare(sonic_source
+    URL https://codeload.github.com/waywardgeek/sonic/tar.gz/b93885dcb70aae50c6f76b0fe4e0868f029a077e
+    URL_HASH SHA256=b76d832649306b53e716c271014c0b8f89f6bcefc43e5068a2eca3cf1946324c
+    SOURCE_SUBDIR no-cmake-project)
+FetchContent_Declare(espeak_source
+    URL https://codeload.github.com/espeak-ng/espeak-ng/tar.gz/4870adfa25b1a32b4361592f1be8a40337c58d6c
+    URL_HASH SHA256=cd83f84c4e495f281ac14e919aecf2834306ec1ea1b498de8ef6000f3a0f90de
+    SOURCE_SUBDIR no-cmake-project)
+FetchContent_MakeAvailable(sonic_source espeak_source)
+
+set(NG_ROOT "${espeak_source_SOURCE_DIR}")
+add_library(sonic STATIC "${sonic_source_SOURCE_DIR}/sonic.c")
+target_include_directories(sonic PUBLIC "${sonic_source_SOURCE_DIR}")
+set(SONIC_LIB sonic)
+set(SONIC_INC "${sonic_source_SOURCE_DIR}")
+set(HAVE_LIBSONIC ON)
+set(USE_LIBSONIC ON)
+set(USE_KLATT ON)
+set(USE_ASYNC OFF)
+set(USE_MBROLA OFF)
+set(USE_LIBPCAUDIO OFF)
+set(USE_SPEECHPLAYER OFF)
+if(ANDROID)
+    set(HAVE_MKSTEMP ON)
+endif()
+add_library(espeak-include INTERFACE)
+target_include_directories(espeak-include INTERFACE "${NG_ROOT}/src/include")
+add_subdirectory("${NG_ROOT}/src/ucd-tools" ucd)
+# The upstream config header must retain the engine's version, not the app's.
+set(PROJECT_VERSION 1.52.0)
+set(PROJECT_VERSION_MAJOR 1)
+set(BUILD_SHARED_LIBS OFF)
+add_subdirectory("${NG_ROOT}/src/libespeak-ng" espeak)
+target_include_directories(espeak-ng PRIVATE "${NG_ROOT}/src/include/compat")
+set(PROJECT_VERSION 0.7)
+set(PROJECT_VERSION_MAJOR 0)
+
+add_library(captain-core STATIC native/captain.cpp native/engine.cpp native/simple/tts.cpp native/simple/config.cpp native/simple/pseudo.cpp)
+target_include_directories(captain-core PUBLIC native)
+target_link_libraries(captain-core PUBLIC espeak-ng sonic)
+if(MSVC)
+    target_compile_options(captain-core PRIVATE /utf-8 /W4)
+else()
+    target_compile_options(captain-core PRIVATE -Wall -Wextra -Wno-unused-variable)
+endif()
+if(ANDROID)
+    add_library(ttscaptain SHARED native/jni.cpp)
+    target_link_libraries(ttscaptain PRIVATE captain-core log)
+    target_link_options(ttscaptain PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,-z,common-page-size=16384" "-Wl,--no-undefined")
+endif()

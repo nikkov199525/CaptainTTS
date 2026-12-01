@@ -1,0 +1,57 @@
+[
+  {
+    "path": "espeak-ng-data/phondata",
+    "size": 554740,
+    "sha256": "a0b643b155cb6b12628d9e7865b57d9fca0d35844614f2594a5e009c80c80bb4"
+  },
+  {
+    "path": "espeak-ng-data/phonindex",
+    "size": 43316,
+    "sha256": "384e5fa6f714ba5356c58008249b78699c31c1ad044b243068d263fb806b7d73"
+  },
+  {
+    "path": "espeak-ng-data/phontab",
+    "size": 58652,
+    "sha256": "1b40690667e1e9aa1ba5e5234773c799e7e72ea751426e5150423d53c3f24fa2"
+  },
+  {
+    "path": "espeak-ng-data/intonations",
+    "size": 2312,
+    "sha256": "031a105bf6bb2ebcd73a2c579ccfb42469b27266db0078af65ae298fd3588b21"
+  },
+  {
+    "path": "espeak-ng-data/en_dict",
+    "size": 168204,
+    "sha256": "1053f74a34af38abb6fbd64b7838dacbc655a687c48ce1bb663d364a127b05de"
+  },
+  {
+    "path": "espeak-ng-data/lang/gmw/en",
+    "size": 148,
+    "sha256": "4c8f40ba654a18e2e5d7837f55db5df294eba3a731cd861d421ea52516c16677"
+  },
+  {
+    "path": "espeak-ng-data/lang/gmw/en-US",
+    "size": 272,
+    "sha256": "4c5f247313a4206d2d5b2b411b973a007b0617f0633add363a74717aba8d421c"
+  },
+  {
+    "path": "espeak-ng-data/voices/!v/m1",
+    "size": 355,
+    "sha256": "304ab12d5fd3c6de619faeddee1760465066b1f70edfd349e0133339f8c2f7f8"
+  },
+  {
+    "path": "espeak-ng-data/voices/!v/m2",
+    "size": 279,
+    "sha256": "8fbece9bb2d91936e9bcae5fe9853396043231fafa512e15bc1b0075fcc299dd"
+  },
+  {
+    "path": "espeak-ng-data/voices/!v/f1",
+    "size": 342,
+    "sha256": "e8658e639d5d80a8cf10ac7bbd90ebbae228b10ef9dd23fd807511ff374d5ddb"
+  },
+  {
+    "path": "espeak-ng-data/voices/!v/f2",
+    "size": 378,
+    "sha256": "292029035cab898631c827b1c8abfc09a413ac11fa9ab4b6fd1963332808496f"
+  }
+]

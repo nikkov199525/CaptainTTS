@@ -1,0 +1,51 @@
+plugins { id 'com.android.application' }
+
+def keyProperties = new Properties()
+def keyFile = rootProject.file('signing.properties')
+if (keyFile.isFile()) keyFile.withInputStream { keyProperties.load(it) }
+def keyStore = keyProperties['storeFile'] ? rootProject.file(keyProperties['storeFile']) : null
+def hasReleaseKey = keyStore?.isFile()
+
+android {
+    namespace 'ru.tiflocomp.tts.captain'
+    compileSdk 37
+    ndkVersion '23.2.8568313'
+    defaultConfig {
+        applicationId 'ru.tiflocomp.tts.captain'
+        minSdk 19
+        targetSdk 35
+        versionCode 205
+        versionName '0.7'
+        externalNativeBuild {
+            cmake { arguments '-DANDROID_STL=c++_static', '-DANDROID_ARM_NEON=FALSE'; targets 'ttscaptain' }
+        }
+    }
+    signingConfigs {
+        if (hasReleaseKey) {
+            local {
+                storeFile keyStore
+                storePassword keyProperties['storePassword']
+                keyAlias keyProperties['keyAlias']
+                keyPassword keyProperties.getProperty('keyPassword', keyProperties['storePassword'])
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig = hasReleaseKey ? signingConfigs.local : signingConfigs.debug
+        }
+    }
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'armeabi-v7a', 'arm64-v8a'
+            universalApk true
+        }
+    }
+    externalNativeBuild { cmake { path file('../CMakeLists.txt'); version '3.22.1' } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    packaging { jniLibs { useLegacyPackaging true } }
+    lint { abortOnError true; disable 'MissingTranslation', 'GradleDependency' }
+}

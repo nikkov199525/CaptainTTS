@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tts_settings_label">Настройки Капитана</string>
+    <string name="setting_default_nummode">Обработка чисел</string>
+    <string name="setting_default_punctuation">Чтение пунктуации</string>
+    <string name="setting_default_pseudo">Включить псевдо-английское произношение</string>
+    <string name="setting_english_espeak_ng">Английский текст через espeak-ng</string>
+    <string name="setting_espeak_language">Язык espeak-ng</string>
+    <string name="setting_espeak_voice">Голос espeak-ng</string>
+    <string name="set_default_message">Установить Капитан в качестве синтезатора речи по умолчанию?</string>
+    <string name="no_settings">Настройки недоступны.</string>
+    <string name="current_tts_locale">Язык по умолчанию: %s</string>
+    <string name="available_voices">Голосовых модулей: %d</string>
+    <string name="sample_text">Так синтезатор речи озвучивает %s текст</string>
+    <string name="voice_data_failed_message">Не удалось загрузить голосовые данные. Проверьте SD-карту.</string>
+    <string name="error_message">Не удалось запустить синтезатор Капитан.</string>
+    <string name="loading_failed_title">Ошибка при загрузке Капитана</string>
+    <string name="loading_failed_message">При загрузке Капитанапроизошла ошибка. Сообщить об этом разработчику?</string>
+    <string name="tts_settings">Общие настройки</string>
+    <string name="engine_settings">Настройки Капитана</string>
+    <string name="loading">Загрузка...</string>
+    <string name="loading_failed">Не удалось загрузить Капитана.</string>
+    <string name="import_dictionaries">Импорт словарей и конфигурации</string>
+    <string name="import_dictionaries_summary">Выберите TXT-файлы из captaintts-data. После редактирования импортируйте файлы снова.</string>
+    <string name="clear_dictionaries">Очистить импортированные файлы</string>
+    <string name="clear_dictionaries_confirmation">Удалить импортированные копии словарей и конфигурации?</string>
+    <string name="dictionaries_imported">Все выбранные файлы импортированы.</string>
+    <string name="dictionary_import_failed">Часть файлов не удалось импортировать. Выберите поддерживаемые TXT-файлы из captaintts-data.</string>
+    <string name="dictionary_clear_failed">Не удалось очистить все импортированные файлы.</string>
+</resources>

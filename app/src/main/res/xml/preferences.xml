@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListPreference android:entries="@array/default_nummode_entries" android:title="@string/setting_default_nummode" android:key="default_nummode" android:summary="" android:defaultValue="0" android:entryValues="@array/default_nummode_values" />
+    <ListPreference android:entries="@array/default_punctuation_entries" android:title="@string/setting_default_punctuation" android:key="default_punctuation" android:summary="" android:defaultValue="none" android:entryValues="@array/default_punctuation_values" />
+    <CheckBoxPreference android:title="@string/setting_default_pseudo" android:key="default_pseudo" android:summary="" android:defaultValue="false" />
+    <CheckBoxPreference android:title="@string/setting_english_espeak_ng" android:key="english_espeak_ng" android:summary="" android:defaultValue="false" />
+    <ListPreference android:entries="@array/espeak_language_entries" android:title="@string/setting_espeak_language" android:key="espeak_language" android:summary="" android:defaultValue="en" android:entryValues="@array/espeak_language_values" />
+    <ListPreference android:entries="@array/espeak_voice_entries" android:title="@string/setting_espeak_voice" android:key="espeak_voice" android:summary="" android:defaultValue="" android:entryValues="@array/espeak_voice_values" />
+    <Preference android:key="import_dictionaries" android:title="@string/import_dictionaries"
+        android:summary="@string/import_dictionaries_summary" />
+    <Preference android:key="clear_dictionaries" android:title="@string/clear_dictionaries" />
+</PreferenceScreen>
