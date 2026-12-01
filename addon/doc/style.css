@@ -1,0 +1,51 @@
+BODY {
+	background: #FFFFFF;
+	color: #000000;
+	font-family: Verdana, "Times New Roman", Arial;
+	font-size: 12pt;
+	line-height: 1.5;
+}
+H1 {
+	text-align: center;
+	font-size: 18pt;
+	font-weight: bold;
+}
+H2 {
+	text-align: center;
+	font-size: 16pt;
+	font-weight: bold
+}
+H3 {
+	text-align: center;
+	font-size: 14pt;
+	font-weight: bold;
+}
+H4 {
+	text-align: center;
+	font-size: 13pt;
+	font-weight: bold;
+}
+H5 {
+	text-align: center;
+	font-size: 12pt;
+	font-weight: bold;
+}
+P {
+	text-align: justify;
+	padding: 6pt 5%;
+	text-indent: 0.5in;
+}
+TABLE {
+	border-collapse: collapse;
+}
+TD, TH {
+	padding: 3px;
+	border: 1px solid #000000;
+}
+TH {
+	font-weight: bold;
+	text-align: center;
+}
+.list_of_contents {
+	list-style-type: none;
+}

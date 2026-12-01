@@ -1,0 +1,5 @@
+﻿This is a list of people that contributed to development of  the Captain for NVDA in various ways since the beginning of the project.
+
+Aleksey Sadovoy
+Nikita Tseykovets
+Anatol Kamynin

@@ -1,0 +1,8 @@
+﻿# The file encoding is UTF-8
+# Ukrainian dictionary by default
+
+# абревіатури
+.nvda.n v d a.i
+.url.u r l.i
+.usb.u s b.i
+.utf.u t f.i

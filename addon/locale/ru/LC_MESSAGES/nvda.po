@@ -1,0 +1,318 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Russian translation of Captain for NVDA\n"
+"POT-Creation-Date: 2021-07-03 20:18+0300\n"
+"PO-Revision-Date: 2021-07-03 20:19+0300\n"
+"Last-Translator: Nikita Tseykovets <tseikovets@rambler.ru>\n"
+"Language-Team: Nikita Tseykovets <tseikovets@rambler.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.1\n"
+"X-Poedit-Basepath: ../../..\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Flags-xgettext: --add-comments=Translators:\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#. Translators: The title of the config.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:43
+msgid "Configuration file (config.txt)"
+msgstr "Файл конфигурации (config.txt)"
+
+#. Translators: The title of the ru_dict.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:45
+msgid "Russian dictionary by default (ru_dict.txt)"
+msgstr "Русский словарь по умолчанию (ru_dict.txt)"
+
+#. Translators: The title of the en_ru_dict.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:47
+msgid "Russian dictionary for pseudo-English (en_ru_dict.txt)"
+msgstr "Русский словарь для псевдоанглийского (en_ru_dict.txt)"
+
+#. Translators: The title of the ru_letters.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:49
+msgid "Russian description of letters by default (ru_letters.txt)"
+msgstr "Русское описание букв по умолчанию (ru_letters.txt)"
+
+#. Translators: The title of the en_ru_letters.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:51
+msgid "Russian description of letters for pseudo-English (en_ru_letters.txt)"
+msgstr "Русское описание букв для псевдоанглийского (en_ru_letters.txt)"
+
+#. Translators: The title of the ru_symbols.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:53
+msgid "Russian description of symbols (ru_symbols.txt)"
+msgstr "Русское описание символов (ru_symbols.txt)"
+
+#. Translators: The title of the uk_dict.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:55
+msgid "Ukrainian dictionary by default (uk_dict.txt)"
+msgstr "Украинский словарь по умолчанию (uk_dict.txt)"
+
+#. Translators: The title of the en_uk_dict.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:57
+msgid "Ukrainian dictionary for pseudo-English (en_uk_dict.txt)"
+msgstr "Украинский словарь для псевдоанглийского (en_uk_dict.txt)"
+
+#. Translators: The title of the uk_letters.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:59
+msgid "Ukrainian description of letters by default (uk_letters.txt)"
+msgstr "Украинское описание букв по умолчанию (uk_letters.txt)"
+
+#. Translators: The title of the en_uk_letters.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:61
+msgid "Ukrainian description of letters for pseudo-English (en_uk_letters.txt)"
+msgstr "Украинское описание букв для псевдоанглийского (en_uk_letters.txt)"
+
+#. Translators: The title of the uk_symbols.txt configuration file. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:63
+msgid "Ukrainian description of symbols (uk_symbols.txt)"
+msgstr "Украинское описание символов (uk_symbols.txt)"
+
+#. Translators: The title of all configuration files. This is the label for an item of submenus in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:90 globalPlugins/captain/__init__.py:141
+msgid "&All files"
+msgstr "&Все файлы"
+
+#. Translators: The label for the "View configuration files" submenu in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:137
+msgid "&View configuration files"
+msgstr "&Просмотреть конфигурационные файлы"
+
+#. Translators: The label for the "Restore configuration files" submenu in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:188
+msgid "&Restore configuration files"
+msgstr "&Восстановить конфигурационные файлы"
+
+#: globalPlugins/captain/__init__.py:194
+msgid "&User"
+msgstr "&Пользовательский"
+
+#: globalPlugins/captain/__init__.py:197
+msgid "&System"
+msgstr "&Системный"
+
+#. Translators: The label for the "View log" submenu in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#. Translators: The label for the "View log" item in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:200 globalPlugins/captain/__init__.py:204
+msgid "View &log"
+msgstr "Просмотреть &журнал"
+
+#. Translators: The label for the "Help" item in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:208
+msgid "&Help"
+msgstr "&Справка"
+
+#. Translators: The label for the "Add-on web page" item in the Captain synthesizer submenu in Tools submenu in the NVDA menu.
+#: globalPlugins/captain/__init__.py:212
+msgid "Add-on &web page"
+msgstr "Страница дополнения в &Интернете"
+
+#. Translators: The label for the category of Captain synthesizer in the Input Gestures dialog.
+#: globalPlugins/captain/__init__.py:214 globalPlugins/captain/__init__.py:227
+#: installTasks.py:45
+msgid "Captain synthesizer"
+msgstr "Синтезатор Капитан"
+
+#. Translators: The command to view all configuration files of Captain synthesizer. This is label for the "Opens configuration files directory of Captain synthesizer" command in the Input Gestures dialog.
+#: globalPlugins/captain/__init__.py:238
+msgid "Opens configuration files directory of Captain synthesizer"
+msgstr "Открывает директорию конфигурационных файлов синтезатора Капитан"
+
+#. Translators: The command to view user log of Captain synthesizer. This is label for the "Opens user log of Captain synthesizer" command in the Input Gestures dialog.
+#: globalPlugins/captain/__init__.py:249
+msgid "Opens user log of Captain synthesizer"
+msgstr "Открывает пользовательский журнал синтезатора Капитан"
+
+#. Translators: The message shown when a command is called during NVDA is running as portable copy.
+#: globalPlugins/captain/__init__.py:255
+msgid "Action cannot be performed because NVDA is running as portable copy."
+msgstr ""
+"Действие не может быть выполнено, потому что NVDA работает как переносная "
+"копия."
+
+#. Translators: The command to view system log of Captain synthesizer. This is label for the "Opens system log of Captain synthesizer" command in the Input Gestures dialog.
+#: globalPlugins/captain/__init__.py:264
+msgid "Opens system log of Captain synthesizer"
+msgstr "Открывает системный журнал синтезатора Капитан"
+
+#. Translators: The message shown when a command is called in NVDA below 2019.3.
+#: globalPlugins/captain/__init__.py:271
+msgid "Command is not supported in NVDA below 2019.3."
+msgstr "Команда не поддерживается в NVDA ниже 2019.3."
+
+#. Translators: The message shown when the Use synthesizer dictionaries option is enabled.
+#: globalPlugins/captain/__init__.py:278
+msgid "Use of synthesizer dictionaries on"
+msgstr "Использование словарей синтезатора включено"
+
+#. Translators: The message shown when the Use synthesizer dictionaries option is disabled.
+#: globalPlugins/captain/__init__.py:281
+msgid "Use of synthesizer dictionaries off"
+msgstr "Использование словарей синтезатора выключено"
+
+#. Translators: The command to toggle use of Captain synthesizer dictionaries. This is label for the "Toggles on and off use of Captain synthesizer dictionaries" command in the Input Gestures dialog.
+#: globalPlugins/captain/__init__.py:284
+msgid "Toggles on and off use of Captain synthesizer dictionaries"
+msgstr "Включает и выключает использование словарей синтезатора Капитан"
+
+#. Translators: The message shown when the Automatic language switching option is enabled.
+#: globalPlugins/captain/__init__.py:291
+msgid "Automatic language switching on"
+msgstr "Автоматическое переключение языков включено"
+
+#. Translators: The message shown when the Automatic language switching option is disabled.
+#: globalPlugins/captain/__init__.py:294
+msgid "Automatic language switching off"
+msgstr "Автоматическое переключение языков выключено"
+
+#. Translators: The command to toggle automatic language switching based on markup. This is label for the "Toggles on and off automatic language switching based on markup" command in the Input Gestures dialog.
+#: globalPlugins/captain/__init__.py:297
+msgid "Toggles on and off automatic language switching based on markup"
+msgstr "Включает и выключает автоматическое переключение языков по разметке"
+
+#. Translators: The message shown when a command is called during NVDA is running in secure mode.
+#: globalPlugins/captain/__init__.py:304
+msgid "Action cannot be performed because NVDA is running in secure mode."
+msgstr ""
+"Действие не может быть выполнено, потому что NVDA работает в безопасном "
+"режиме."
+
+#. Translators: The message shown when a command is called when the synthesizer is not selected.
+#: globalPlugins/captain/__init__.py:316
+msgid "Captain synthesizer is not selected"
+msgstr "Синтезатор Капитан не выбран"
+
+#. Translators: The message box shown when an user tries to view a previously deleted configuration file.
+#: globalPlugins/captain/__init__.py:327
+msgid ""
+"Cannot open {} because the corresponding file was previously deleted.\n"
+"Do you want to restore this file to default?"
+msgstr ""
+"Невозможно открыть {}, так как соответствующий файл был ранее удалён.\n"
+"Вы хотите восстановить этот файл по умолчанию?"
+
+#. Translators: The title of warning message boxses.
+#: globalPlugins/captain/__init__.py:327 globalPlugins/captain/__init__.py:334
+#: globalPlugins/captain/__init__.py:347 globalPlugins/captain/__init__.py:352
+#: globalPlugins/captain/__init__.py:374 installTasks.py:41
+msgid "Warning"
+msgstr "Предупреждение"
+
+#. Translators: The message box shown when an user tries to open a nonexistent directory of configuration files.
+#: globalPlugins/captain/__init__.py:334
+msgid ""
+"The directory of configuration files not found.\n"
+"Do you want to create it and restore all files to default?"
+msgstr ""
+"Директория конфигурационных файлов не найдена.\n"
+"Вы хотите создать её и восстановить все файлы по умолчанию?"
+
+#. Translators: The message box shown when an user tries to restore the configuration file.
+#: globalPlugins/captain/__init__.py:347
+msgid ""
+"Are you sure you want to restore the {} to default?\n"
+"As a result of this procedure, all user changes to this file will be lost."
+msgstr ""
+"Вы уверены, что хотите восстановить {} по умолчанию?\n"
+"В результате этой процедуры все пользовательские изменения в этом файле "
+"будут потеряны."
+
+#. Translators: The message box shown when a user tries to restore all configuration files.
+#: globalPlugins/captain/__init__.py:352
+msgid ""
+"Are you sure you want to restore all configuration files to default?\n"
+"As a result of this procedure, all user changes to these files will be lost."
+msgstr ""
+"Вы уверены, что хотите восстановить все конфигурационные файлы по "
+"умолчанию?\n"
+"В результате этой процедуры все пользовательские изменения в этих файлах "
+"будут потеряны."
+
+#. Translators: The message shown when the log of Captain synthesizer can not be viewed because the file was not found.
+#: globalPlugins/captain/__init__.py:374 globalPlugins/captain/__init__.py:377
+msgid "The log file is not found."
+msgstr "Файл журнала не найден."
+
+#. Translators: The message box shown when the Add-on is installed in NVDA below 2019.3.
+#: installTasks.py:39
+msgid ""
+"The Captain synthesizer  was installed in compatibility mode with older "
+"versions of NVDA.\n"
+"Its functionality will be limited, and when upgrading to NVDA 2019.3 or "
+"later, it will stop working.\n"
+"To recovery the synthesizer after upgrading to NVDA 2019.3, you will need to "
+"reinstall it from the add-on file."
+msgstr ""
+"Синтезатор Капитан был установлен в режиме совместимости со старыми версиями "
+"NVDA.\n"
+"Его функциональность будет ограничена, а при обновлении на NVDA 2019.3 и "
+"новее он перестанет работать.\n"
+"Для восстановления работоспособности синтезатора после обновления на NVDA "
+"2019.3, потребуется выполнить его переустановку из файла дополнения."
+
+#. Translators: The message box shown at the end of the add-on installation
+#: installTasks.py:45
+msgid ""
+"To learn about all features and settings as well as terms of use and "
+"distribution of the Captain speech synthesizer, after restarting, open the "
+"NVDA menu, enter the Tools submenu, enter the Captain synthesizer submenu, "
+"and activate the Help item."
+msgstr ""
+"Чтобы узнать обо всех возможностях и настройках, а также условиях "
+"использования и распространения синтезатора речи Капитан, после перезагрузки "
+"откройте меню NVDA, войдите в подменю «Сервис», войдите в подменю "
+"«Синтезатор Капитан» и активируйте элемент «Справка»."
+
+#. Translators: The mode which specifies that the Captain synthesizer will read the Latin text as Russian transliteration of Latin. This is the label for an item of the Processing of Latin combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain.py:38 synthDrivers/captain/__init__.py:71
+msgid "Transliteration"
+msgstr "Транслитерация"
+
+#. Translators: The mode which specifies that the Captain synthesizer will read the Latin text as English with a strong Russian accent. This is the label for an item of the Processing of Latin combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain.py:38 synthDrivers/captain/__init__.py:73
+msgid "Pseudo-English"
+msgstr "Псевдоанглийский"
+
+#. Translators: The label for the "Processing of Latin" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain.py:89 synthDrivers/captain/__init__.py:125
+msgid "Processing of &non-cyrillic text"
+msgstr "Обработка &некириллического текста"
+
+#. Translators: The label for the "Rate correction of second voice" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:127
+msgid "&Rate correction of second voice"
+msgstr "Коррекция &скорости второго голоса"
+
+#. Translators: The label for the "Pitch correction of second voice" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:129
+msgid "&Pitch correction of second voice"
+msgstr "Коррекция &высоты второго голоса"
+
+#. Translators: The label for the "Volume correction of second voice" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:131
+msgid "V&olume correction of second voice"
+msgstr "Коррекция гр&омкости второго голоса"
+
+#. Translators: The label for the "Use synthesizer dictionaries" checkbox in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:133
+msgid "Use synthesizer &dictionaries"
+msgstr "Использовать слова&ри синтезатора"
+
+#. Translators: The label for the "Pause between words" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:135
+msgid "P&ause between words"
+msgstr "&Пауза между словами"
+
+#. Translators: The label for the "Pause between parts of sentences" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:137
+msgid "P&ause between parts of sentences"
+msgstr "&Пауза между частями предложений"
+
+#. Translators: The label for the "Pause between sentences" combo box in the Speech category in the NVDA Settings dialog.
+#: synthDrivers/captain/__init__.py:139
+msgid "P&ause between sentences"
+msgstr "&Пауза между предложениями"

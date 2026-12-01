@@ -1,0 +1,5 @@
+﻿# The file encoding is UTF-8
+# Russian description of letters by default
+
+.Ⰰ.ⰰ.аз.а.1
+.Ⰱ.ⰱ.буки.б.0

@@ -1,0 +1,5 @@
+﻿# The file encoding is UTF-8
+# Ukrainian description of letters for pseudo-English
+
+.Ⰰ.ⰰ.аз.а.1
+.Ⰱ.ⰱ.буки.б.0
